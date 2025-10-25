@@ -1,0 +1,17 @@
+9bfcd5ce3a91bd774aa461d5a7b68fe9 *DESCRIPTION
+42b384c28d055bea62b32e89f831963a *NAMESPACE
+32d4dd55bc4043add6a02217d8bb4def *R/LBI.R
+629d794dd2bd4c7dc67f5acd3fb332e4 *R/pkg_check.R
+fda3fde6a208e6fa9ece114b52690377 *R/utils.R
+0e53c4a6cf17006a35882f09b5f5c3dc *R/windrose.R
+8378d3ff43d90daaecf5227a553cc155 *README.md
+4d67291df2a000c12d8c45e5d212ed5b *build/vignette.rds
+23ddcb384c7ffa164e8310097170ce30 *inst/doc/LBI.R
+fb38c114785c426560e0a7bbac761649 *inst/doc/LBI.Rmd
+eafd3588b78b859c55e263f7f77948da *inst/doc/LBI.html
+edf71d6777e6ed36dcd517103167648d *man/LBI.Rd
+6e0b9b3a523fb21b78f242bcc3351e28 *man/windrose.Rd
+94f143d0ac34774598b720844edce876 *tests/testthat.R
+f74ac2fd675ad241e88ea23ba8a5c0cd *tests/testthat/test-LBI.R
+dd76f62fffe347ce54dd6783d4d9b8e5 *tests/testthat/test-windrose.R
+fb38c114785c426560e0a7bbac761649 *vignettes/LBI.Rmd
